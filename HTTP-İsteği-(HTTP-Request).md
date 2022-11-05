@@ -1,6 +1,7 @@
+# Giriş
 Eklentiniz içinde harici bir HTTP isteği oluşturmak için **HTTPRequestHelper** sınıfını kullanabilirsiniz. CORS sorunu yaşamamak için bu sınıfa entegre edilmiş bir Cors Proxy server yardımcısı da mevcuttur. 
 
-### Kullanılabilir Nitelikler
+# Kullanılabilir Nitelikler
 |Nitelik|Veri Türü|Seçenekler|Varsayılan|Açıklama|
 |--|:--:|--|--|--|
 |CorsProxy=|Boolean|True, False|False|İstek öncesinde Cors Proxy'nin kullanımını ayarlar. True, Cors Proxy kullanır.|
@@ -15,7 +16,7 @@ Eklentiniz içinde harici bir HTTP isteği oluşturmak için **HTTPRequestHelper
 |CorsStatus()|Boolean|True, False|False|CORS Sunucusunun aktif olarak kullanılıp kullanılmadığını döner. Send() komutundan sonra kullanılır.|
 |Header(Key)|String|-||HTTP isteği sonucunda gelen Header verilerini alır. Send() komutundan sonra kullanılır.|
 
-### Örnek Kullanım
+# Örnek Kullanım
 ```asp
 <%
 Set HTTPRequest = New HTTPRequestHelper
